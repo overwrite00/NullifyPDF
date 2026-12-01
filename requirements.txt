@@ -10,7 +10,7 @@ PyMuPDF==2.1
 # Optional on Windows: used to render DOCX with the installed Microsoft Word
 # application, preserving layout and formatting. The OOXML fallback remains
 # available when Word/pywin32 is not present.
-pywin32==311; sys_platform == "win32"
+pywin32==312; sys_platform == "win32"
 
 # NLP & Security Analysis
 presidio-analyzer==2.2.366
