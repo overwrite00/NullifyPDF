@@ -3,10 +3,10 @@
 # Update script handles version detection automatically
 
 # UI Framework (compatible with Python 3.13)
-PySide6==6.12.0
+PySide6==6.12.1
 
 # PDF Processing (abi3 wheel, compatible with Python 3.13)
-PyMuPDF==2.1
+PyMuPDF==2.3
 # Optional on Windows: used to render DOCX with the installed Microsoft Word
 # application, preserving layout and formatting. The OOXML fallback remains
 # available when Word/pywin32 is not present.
@@ -14,9 +14,9 @@ pywin32==311; sys_platform == "win32"
 
 # NLP & Security Analysis
 presidio-analyzer==2.2.366
-spacy==3.8.18
+spacy==3.8.21
 # Local token-classification models; PyTorch is intentionally not required at runtime.
-onnxruntime==1.31.1
+onnxruntime==1.32.0
 tokenizers==0.23.3
 cryptography==50.0.2
 # OS keyring (macOS Keychain / Linux Secret Service) for the local master key;
